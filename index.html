@@ -1,252 +1,318 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-   <meta name="referrer" contect="no-referrer">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Famo-Legacy OmniSphere: Sovereign Weather Station!</title>
-    <style>
-        body {
-            background-color: #0b0c10;
-            color: #c5c6c7;
-            font-family: 'Courier New', Courier, monospace;
-            margin: 0;
-            padding: 0 0 20px 0;
-            text-align: center;
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Official corporate and bibliographic showcase for Writer's Legacy Team Magazine (U.S. ISSN 3143-9756, WorldCat OCLC #1612579462, ARK NAAN 16766), Writerslegacyteam Publishing, and Famo Nation Distribution in Muskogee, OK.">
+    <meta name="keywords" content="Writer's Legacy Team Magazine, WLT-MAG, U.S. ISSN 3143-9756, OCLC 1612579462, ARK NAAN 16766, Writerslegacyteam Publishing, Famo Nation Distribution, Muskogee Oklahoma">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0A0A0C">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0C'/%3E%3Cpath d='M32 8l6 14 15-4-8 13 12 9-16 2-1 16-10-13-10 13-1-16-16-2 12-9-8-13 15 4z' fill='%23D4AF37'/%3E%3C/svg%3E">
+    <meta property="og:title" content="Writer's Legacy Team Magazine (WLT-MAG) | U.S. ISSN 3143-9756 Sovereign Metadata &amp; Broadcast Registry">
+    <meta property="og:description" content="Library-indexed independent publication, music distribution, and 24-7 broadcast hub (U.S. ISSN 3143-9756 | ARK NAAN 16766) headquartered in Muskogee, Oklahoma.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://writerslegacyteampublishing.substack.com">
+    <meta property="og:image" content="https://rap1033ssmm-crypto.github.io/the-famo-legacy-omnisphere-metadata-registry/omnisphere_flyer.webp">
+    <link rel="canonical" href="https://writerslegacyteampublishing.substack.com">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Writer's Legacy Team Magazine (WLT-MAG) | U.S. ISSN 3143-9756 Sovereign Metadata &amp; Broadcast Registry</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Periodical",
+          "@id": "https://writerslegacyteampublishing.substack.com/#periodical",
+          "name": "Writer's Legacy Team Magazine",
+          "alternateName": "WLT-MAG",
+          "issn": "3143-9756",
+          "inLanguage": "en-US",
+          "description": "Corporate publication and bibliographic metadata registry for independent artists, authors, journalists, researchers, sponsors, and global readers.",
+          "url": "https://writerslegacyteampublishing.substack.com",
+          "publisher": {"@id": "https://writerslegacyteampublishing.substack.com/#organization"},
+          "identifier": ["WorldCat OCLC #1612579462", "ARK NAAN 16766", "https://doi.org/10.5281/zenodo.25511338", "https://doi.org/10.5281/zenodo.21515846"]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://writerslegacyteampublishing.substack.com/#organization",
+          "name": "Writerslegacyteam Publishing",
+          "alternateName": "The Famo-Legacy OmniSphere",
+          "url": "https://writerslegacyteampublishing.substack.com",
+          "address": {"@type": "PostalAddress", "addressLocality": "Muskogee", "addressRegion": "OK", "postalCode": "74401", "addressCountry": "US"},
+          "geo": {"@type": "GeoCoordinates", "latitude": 35.7478, "longitude": -95.3697},
+          "founder": {
+            "@type": "Person",
+            "name": "Robert A. Parker",
+            "alternateName": "TheMr",
+            "jobTitle": "Principal Systems Architect, Founder, Editor-in-Chief & CEO",
+            "identifier": ["https://orcid.org/0009-0009-3719-0307", "https://openalex.org/A5170488216"]
+          },
+          "identifier": ["Wikidata Q142328332", "BMI Publisher IPI 01304858257", "ISOC Global Member ID 2395668", "SSRN Author ID 14136609", "NAICS 516210"],
+          "contactPoint": [
+            {"@type": "ContactPoint", "contactType": "distribution and label desk", "email": "Famonationdistribution@gmail.com"},
+            {"@type": "ContactPoint", "contactType": "editorial and corporate publication", "email": "Writerslegacyteammagazine@gmail.com"}
+          ]
         }
-        /* EMERGENCY BROADCAST SYSTEM design code */
-        .emergency-alert-banner {
-            background-color: #ff3333;
-            color: #ffffff;
-            font-weight: bold;
-            letter-spacing: 2px;
-            padding: 14px;
-            font-size: 1.1rem;
-            border-bottom: 3px solid #ffffff;
-            box-shadow: 0 4px 15px rgba(255, 51, 51, 0.4);
-            text-transform: uppercase;
-            margin-bottom: 30px;
-        }
-        .pulse-indicator {
-            display: inline-block;
-            width: 12px;
-            height: 12px;
-            background-color: #ffffff;
-            border-radius: 50%;
-            margin-right: 10px;
-            animation: alertPulse 1.5s infinite;
-        }
-        @keyframes alertPulse {
-            0% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.3; transform: scale(0.9); }
-            100% { opacity: 1; transform: scale(1); }
-        }
-        h1 {
-            color: #66fcf1;
-            font-size: 2.2rem;
-            letter-spacing: 3px;
-            margin-bottom: 5px;
-            padding: 0 20px;
-        }
-        .subtitle {
-            color: #45f3ff;
-            font-size: 1.1rem;
-            margin-bottom: 30px;
-            text-transform: uppercase;
-            padding: 0 20px;
-        }
-        .show-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-        .city-card {
-            background: #1f2833;
-            border: 2px solid #45f3ff;
-            border-radius: 8px;
-            padding: 25px;
-            width: 280px;
-            box-shadow: 0 4px 15px rgba(69, 243, 255, 0.2);
-        }
-        .city-name {
-            color: #ffffff;
-            font-size: 1.5rem;
-            font-weight: bold;
-        }
-        .region {
-            color: #66fcf1;
-            font-size: 0.85rem;
-            margin-top: 5px;
-            margin-bottom: 15px;
-        }
-        .temp-display {
-            font-size: 3rem;
-            color: #ffffff;
-            font-weight: bold;
-            margin: 15px 0;
-        }
-        .weather-condition {
-            color: #45f3ff;
-            font-size: 1.1rem;
-            margin-bottom: 20px;
-        }
-        .metrics-grid {
-            border-top: 1px dashed #45f3ff;
-            padding-top: 15px;
-            text-align: left;
-        }
-        .metric-item {
-            font-size: 0.9rem;
-            margin: 8px 0;
-        }
-        .metric-value {
-            color: #ffffff;
-            font-weight: bold;
-            float: right;
-        }
-        .broadcast-footer {
-            margin-top: 40px;
-            font-size: 0.85rem;
-            color: #66fcf1;
-            border-top: 1px solid #1f2833;
-            padding-top: 20px;
-            margin-left: 20px;
-            margin-right: 20px;
-        }
-    </style>
+      ]
+    }
+    </script>
 </head>
 <body>
-
-    <!-- OMNISPHERE UNRESTRICTED EMERGENCY BROADCAST SYSTEM OVERLAY -->
-    <div class="emergency-alert-banner">
-        <span class="pulse-indicator"></span>
-        OmniSphere Signal Status: Unrestricted Emergency Broadcast Protocol Active • 4-State Grid Monitored Securely
-    </div>
-
-    <h1>THE FAMO-LEGACY OMNISPHERE</h1>
-    <div class="subtitle">Sovereign Atmospheric Broadcast & Climate Command</div>
-
-    <div class="show-container">
-        <!-- NODE 01: MUSKOGEE OKLAHOMA -->
-        <div class="city-card">
-            <div class="city-name" id="name-0">Loading...</div>
-            <div class="region">OmniSphere Sovereign HQ Node</div>
-            <div class="temp-display" id="temp-0">--°F</div>
-            <div class="weather-condition" id="cond-0">Streaming metadata...</div>
-            <div class="metrics-grid">
-                <div class="metric-item">Wind Velocity: <span class="metric-value" id="wind-0">-- mph</span></div>
-                <div class="metric-item">Atmosphere: <span class="metric-value" id="hum-0">--%</span></div>
-            </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="telemetry-bar" aria-label="Live registry telemetry">
+            <span class="telemetry-item"><strong>UTC</strong> <time id="utc-clock">Loading...</time></span>
+            <span class="telemetry-item"><strong>CENTRAL</strong> <time id="central-clock">Loading...</time></span>
+            <span class="telemetry-item"><strong>HQ</strong> Muskogee, Oklahoma</span>
         </div>
-
-        <!-- NODE 02: RAPID CITY SOUTH DAKOTA -->
-        <div class="city-card">
-            <div class="city-name" id="name-1">Loading...</div>
-            <div class="region">OmniSphere Expansion Node</div>
-            <div class="temp-display" id="temp-1">--°F</div>
-            <div class="weather-condition" id="cond-1">Streaming metadata...</div>
-            <div class="metrics-grid">
-                <div class="metric-item">Wind Velocity: <span class="metric-value" id="wind-1">-- mph</span></div>
-                <div class="metric-item">Atmosphere: <span class="metric-value" id="hum-1">--%</span></div>
-            </div>
+        <div class="masthead">
+            <p class="kicker">Independent Publication • Distribution • Broadcast</p>
+            <h1><span class="brand-mark">The Famo-Legacy OmniSphere</span>Writer's Legacy Team Magazine</h1>
+            <p class="dek">Official corporate publication, bibliographic metadata registry, and sovereign broadcast command hub for WLT-MAG and Writerslegacyteam Publishing.</p>
         </div>
+    </header>
 
-        <!-- NODE 03: KANSAS CITY MISSOURI -->
-        <div class="city-card">
-            <div class="city-name" id="name-2">Loading...</div>
-            <div class="region">Ecosystem Benchmark Zone</div>
-            <div class="temp-display" id="temp-2">--°F</div>
-            <div class="weather-condition" id="cond-2">Streaming metadata...</div>
-            <div class="metrics-grid">
-                <div class="metric-item">Wind Velocity: <span class="metric-value" id="wind-2">-- mph</span></div>
-                <div class="metric-item">Atmosphere: <span class="metric-value" id="hum-2">--%</span></div>
+    <main id="main">
+        <section class="section" aria-labelledby="identifiers-heading">
+            <p class="section-kicker">Section 1 / Masthead</p>
+            <h2 class="section-heading" id="identifiers-heading">Sovereign Masthead &amp; Verified Serial Identifiers</h2>
+            <div class="identifier-grid">
+                <article class="card">
+                    <h3>U.S. ISSN</h3>
+                    <span class="identifier">3143-9756</span>
+                    <p><a href="https://portal.issn.org/resource/ISSN/3143-9756" target="_blank" rel="noopener noreferrer">Verify at the ISSN Portal</a></p>
+                </article>
+                <article class="card">
+                    <h3>WorldCat OCLC</h3>
+                    <span class="identifier">#1612579462</span>
+                    <p><a href="https://search.worldcat.org/title/1612579462" target="_blank" rel="noopener noreferrer">View the WorldCat record</a></p>
+                </article>
+                <article class="card">
+                    <h3>ARK NAAN</h3>
+                    <span class="identifier">16766</span>
+                    <p><a href="https://n2t.net/ark:/16766" target="_blank" rel="noopener noreferrer">Verify the ARK registry</a></p>
+                </article>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div class="broadcast-footer">The Famo-Legacy OmniSphere Network • Direct Server Rendered Analytics • Unrestricted Feed</div>
+        <section class="section" aria-labelledby="architecture-heading">
+            <p class="section-kicker">Section 2 / Ecosystem</p>
+            <h2 class="section-heading" id="architecture-heading">Ecosystem Architecture</h2>
+            <div class="architecture-grid">
+                <article class="card">
+                    <h3>Writerslegacyteam Publishing</h3>
+                    <p>Corporate publisher and editorial organization for Writer's Legacy Team Magazine.</p>
+                </article>
+                <article class="card">
+                    <h3>Famo Nation Distribution</h3>
+                    <p>Music distribution and label operations using an 80/20 distribution model.</p>
+                </article>
+                <article class="card">
+                    <h3>Famo Nation Media Records</h3>
+                    <p>Media record and release catalog operations within the publishing ecosystem.</p>
+                </article>
+                <article class="card">
+                    <h3>Quantum Pulse Broadcast</h3>
+                    <p>The Quantum Pulse Session 24-7 Radio and Quantum Pulse TV comprise the broadcast layer.</p>
+                </article>
+                <article class="card">
+                    <h3>Sovereign Black-Box Depository</h3>
+                    <p>Preservation and depository layer for publication and master assets.</p>
+                </article>
+                <article class="card">
+                    <h3>Principal Systems Architect</h3>
+                    <p>Robert A. Parker (TheMr), Founder, Editor-in-Chief &amp; CEO.</p>
+                    <p><a href="https://orcid.org/0009-0009-3719-0307" target="_blank" rel="noopener noreferrer">ORCID 0009-0009-3719-0307</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="ledger-heading">
+            <p class="section-kicker">Section 3 / Indexing Ledger</p>
+            <h2 class="section-heading" id="ledger-heading">Verified Scholarly, Library &amp; DOI Indexing Ledger</h2>
+            <div class="ledger-grid">
+                <article class="card">
+                    <h3>OpenAlex</h3>
+                    <p>Author ID <strong>A5170488216</strong></p>
+                </article>
+                <article class="card">
+                    <h3>Wikidata</h3>
+                    <p><a href="https://www.wikidata.org/wiki/Q142328332" target="_blank" rel="noopener noreferrer">Entity Q142328332</a></p>
+                </article>
+                <article class="card">
+                    <h3>Zenodo DOI 25511338</h3>
+                    <p><a href="https://doi.org/10.5281/zenodo.25511338" target="_blank" rel="noopener noreferrer">10.5281/zenodo.25511338</a></p>
+                </article>
+                <article class="card">
+                    <h3>Zenodo DOI 21515846</h3>
+                    <p><a href="https://doi.org/10.5281/zenodo.21515846" target="_blank" rel="noopener noreferrer">10.5281/zenodo.21515846</a></p>
+                </article>
+                <article class="card">
+                    <h3>Web Preservation</h3>
+                    <p>Records are preserved through Internet Archive, Perma.cc, Arquivo.pt, Vefsafn.is, and Megalodon.</p>
+                </article>
+                <article class="card">
+                    <h3>Directory Rankings</h3>
+                    <p>InboxReads 2026: #1 Metadata, #1 Information, #6 Interviews, #11 Community, #16 Poetry, and #44 Music.</p>
+                    <p><a href="https://inboxreads.co" target="_blank" rel="noopener noreferrer">InboxReads directory</a></p>
+                </article>
+            </div>
+
+            <div class="hash-tool">
+                <h3 class="section-heading" id="hash-heading">SHA-256 Proof-of-Existence Utility</h3>
+                <p class="section-intro">Generate a local SHA-256 integrity seal from the canonical registry metadata and the current UTC ISO-8601 timestamp. The calculation occurs in your browser.</p>
+                <pre class="hash-output" id="hash-output" tabindex="0">No integrity seal generated.</pre>
+                <div class="button-row">
+                    <button class="button" type="button" id="generate-hash">Generate SHA-256 seal</button>
+                    <button class="button secondary" type="button" id="copy-hash">Copy seal</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="command-heading">
+            <p class="section-kicker">Section 4 / Command Hub</p>
+            <h2 class="section-heading" id="command-heading">Live Command Hub &amp; Intake Portal</h2>
+            <div class="status-grid" aria-live="polite">
+                <article class="card status-card">
+                    <div><h3>WLT-MAG Substack</h3><p>Publication and editorial terminal</p></div>
+                    <span class="status-badge" data-state="checking" data-status-for="substack"><span class="status-dot"></span><span class="status-text">Checking</span></span>
+                </article>
+                <article class="card status-card">
+                    <div><h3>Quantum Pulse Switchboard</h3><p>24-7 radio and TV command terminal</p></div>
+                    <span class="status-badge" data-state="checking" data-status-for="switchboard"><span class="status-dot"></span><span class="status-text">Checking</span></span>
+                </article>
+                <article class="card status-card">
+                    <div><h3>The Pulse News Desk</h3><p>Protopage news desk terminal</p></div>
+                    <span class="status-badge" data-state="checking" data-status-for="newsdesk"><span class="status-dot"></span><span class="status-text">Checking</span></span>
+                </article>
+            </div>
+            <div class="link-grid" style="margin-top: 1rem;">
+                <a class="action-link" href="https://writerslegacyteampublishing.substack.com" target="_blank" rel="noopener noreferrer" aria-label="Open Writer's Legacy Team Magazine on Substack in a new tab">WLT-MAG Substack</a>
+                <a class="action-link" href="https://rap1033ssmm-crypto.github.io/the-famo-legacy-omnisphere-metadata-registry/switchboard.html?mode=widget" target="_blank" rel="noopener noreferrer" aria-label="Open Quantum Pulse 24-7 broadcast switchboard in a new tab">Quantum Pulse Switchboard</a>
+                <a class="action-link" href="https://www.protopage.com/wlt-mag" target="_blank" rel="noopener noreferrer" aria-label="Open The Pulse News Desk in a new tab">The Pulse News Desk</a>
+                <a class="action-link" href="https://robertaparker.link" target="_blank" rel="noopener noreferrer" aria-label="Open the sovereign intake and master link portal in a new tab">Sovereign Intake Portal</a>
+                <a class="action-link" href="https://bsky.app/profile/wltmag.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Open WLT-MAG Open-Protocol Feed on Bluesky in a new tab">WLT-MAG on Bluesky</a>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="provenance-heading">
+            <p class="section-kicker">Section 5 / Provenance &amp; Legal</p>
+            <h2 class="section-heading" id="provenance-heading">Section 4 Provenance, NAICS 516210 Classification &amp; Legal Footer</h2>
+            <div class="ledger-grid">
+                <article class="card">
+                    <h3>Section 4 Provenance</h3>
+                    <ul class="provenance-list">
+                        <li>Operational headquarters: Muskogee, Oklahoma 74401</li>
+                        <li>UN/LOCODE: US MKO</li>
+                        <li>Plus Code: 8676PHQG+C2</li>
+                        <li>Amateur/Broadcast Grid: EM25hr</li>
+                        <li>Coordinates: 35.7478° N, 95.3697° W</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Corporate Classification</h3>
+                    <ul class="provenance-list">
+                        <li>NAICS 516210 — Media Streaming Distribution Services, Social Networks, and Other Media Networks and Content Providers</li>
+                        <li>Official BMI Music Publisher IPI: 01304858257</li>
+                        <li>ISOC Global Member ID: 2395668</li>
+                        <li>SSRN Author ID: 14136609</li>
+                        <li>OpenAlex Author ID: A5170488216</li>
+                    </ul>
+                </article>
+            </div>
+            <h3 class="section-heading" style="margin-top: 3rem;">Cite This Registry</h3>
+            <ul class="citation-list">
+                <li><strong>MLA</strong><code>Writerslegacyteam Publishing. “Writer’s Legacy Team Magazine (WLT-MAG).” U.S. ISSN 3143-9756, WorldCat OCLC 1612579462, 2026.</code></li>
+                <li><strong>APA</strong><code>Writerslegacyteam Publishing. (2026). <em>Writer’s Legacy Team Magazine (WLT-MAG)</em>. U.S. ISSN 3143-9756.</code></li>
+                <li><strong>Chicago</strong><code>Writerslegacyteam Publishing. “Writer’s Legacy Team Magazine (WLT-MAG).” U.S. ISSN 3143-9756. 2026.</code></li>
+                <li><strong>ASA</strong><code>Writerslegacyteam Publishing. 2026. “Writer’s Legacy Team Magazine (WLT-MAG).” U.S. ISSN 3143-9756.</code></li>
+                <li><strong>AMA</strong><code>Writerslegacyteam Publishing. Writer’s Legacy Team Magazine (WLT-MAG). U.S. ISSN 3143-9756. 2026.</code></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>© 2026 Writerslegacyteam Publishing | Writer's Legacy Team Magazine (WLT-MAG — U.S. ISSN 3143-9756 | WorldCat OCLC #1612579462 | Registered ARK NAAN: 16766) | Famo Nation Distribution | The Famo-Legacy OmniSphere. All Rights Reserved.</p>
+            <p>Bibliographic identifiers, registry records, and repository records represent catalog, registry, and repository records. External links open official ecosystem terminals.</p>
+            <p><a href="mailto:Writerslegacyteammagazine@gmail.com">Writerslegacyteammagazine@gmail.com</a> · <a href="mailto:Famonationdistribution@gmail.com">Famonationdistribution@gmail.com</a> · <a href="https://writerslegacyteampublishing.substack.com/about" target="_blank" rel="noopener noreferrer">Terms &amp; Privacy</a></p>
+        </div>
+    </footer>
 
     <script>
-        const locations = [
-            { name: "Muskogee, OK", lat: 35.7479, lon: -95.3697 },
-            { name: "Rapid City, SD", lat: 44.0805, lon: -103.2310 },
-            { name: "Kansas City, MO", lat: 39.0997, lon: -94.5786 }
-        ];
+        const utcClock = document.getElementById("utc-clock");
+        const centralClock = document.getElementById("central-clock");
 
-        async function fetchWeatherBroadcast() {
-            for (let i = 0; i < locations.length; i++) {
-                try {
-                    // VERIFIED DATA PIPELINE LINK WITH ACCURATE DYNAMIC STRING INTERPOLATION
-                    const url = `https://api.open-meteo.com/v1/forecast?latitude=${locations[i].lat}&longitude=${locations[i].lon}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph;
+        function updateClocks() {
+            const now = new Date();
+            utcClock.dateTime = now.toISOString();
+            utcClock.textContent = now.toISOString();
+            centralClock.dateTime = now.toISOString();
+            centralClock.textContent = new Intl.DateTimeFormat("en-US", {
+                timeZone: "America/Chicago",
+                year: "numeric",
+                month: "2-digit",
+                day: "2-digit",
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: false,
+                timeZoneName: "short"
+            }).format(now);
+        }
 
-                    
-                    const weatherCodeMap = {
-                        0: "Clear Conditions", 1: "Mainly Clear Node", 2: "Partly Clouded", 3: "Overcast Sky",
-                        45: "Dense Vapor / Fog", 51: "Light Atmospheric Drizzle", 61: "Precipitation Flow",
-                        71: "Cryo Node / Snowfall", 95: "Electrical Storm Activity"
-                    };
-                    
-                    let conditionText = weatherCodeMap[data.current.weather_code] || "Stable Infrastructure Atmosphere";
+        updateClocks();
+        setInterval(updateClocks, 1000);
 
-                   document.getElementById('name-' + i).innerText = locations[i].name;
-document.getElementById('temp-' + i).innerText = Math.round(data.current.temperature_2m) + "°F";
-document.getElementById('cond-' + i).innerText = conditionText;
-document.getElementById('wind-' + i).innerText = Math.round(data.current.wind_speed_10m) + " mph";
-document.getElementById('hum-' + i).innerText = data.current.relative_humidity_2m + "%";
-                } catch (error) {
-                    console.error("OmniSphere system bypass error:", error);
-                }
+        async function checkEndpoint(name, url) {
+            const badge = document.querySelector(`[data-status-for="${name}"]`);
+            if (!badge) return;
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 7000);
+            try {
+                await fetch(url, { mode: "no-cors", cache: "no-store", signal: controller.signal });
+                badge.dataset.state = "available";
+                badge.querySelector(".status-text").textContent = "Endpoint resolved";
+            } catch {
+                badge.dataset.state = "unavailable";
+                badge.querySelector(".status-text").textContent = "Check link";
+            } finally {
+                clearTimeout(timeout);
             }
         }
 
-        // Initialize active streaming channels instantly on load
-        fetchWeatherBroadcast();
+        checkEndpoint("substack", "https://writerslegacyteampublishing.substack.com");
+        checkEndpoint("switchboard", "https://rap1033ssmm-crypto.github.io/the-famo-legacy-omnisphere-metadata-registry/switchboard.html?mode=widget");
+        checkEndpoint("newsdesk", "https://www.protopage.com/wlt-mag");
 
-        // 15-Minute Automated Unattended Refresh Command Loop
-        setInterval(fetchWeatherBroadcast, 900000);
+        const hashOutput = document.getElementById("hash-output");
+        let generatedHash = "";
+
+        document.getElementById("generate-hash").addEventListener("click", async () => {
+            const timestamp = new Date().toISOString();
+            const canonicalMetadata = ["Writer's Legacy Team Magazine", "WLT-MAG", "U.S. ISSN 3143-9756", "WorldCat OCLC #1612579462", "ARK NAAN 16766", "10.5281/zenodo.25511338", "10.5281/zenodo.21515846", timestamp].join("|");
+            try {
+                const bytes = new TextEncoder().encode(canonicalMetadata);
+                const digest = await crypto.subtle.digest("SHA-256", bytes);
+                generatedHash = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, "0")).join("");
+                hashOutput.textContent = `${timestamp}\n${generatedHash}`;
+            } catch {
+                generatedHash = "";
+                hashOutput.textContent = "SHA-256 generation is unavailable in this browser context.";
+            }
+        });
+
+        document.getElementById("copy-hash").addEventListener("click", async () => {
+            if (!generatedHash) return;
+            try {
+                await navigator.clipboard.writeText(generatedHash);
+                hashOutput.textContent = `${hashOutput.textContent}\nCopied to clipboard`;
+            } catch {
+                hashOutput.textContent = `${hashOutput.textContent}\nClipboard access unavailable`;
+            }
+        });
     </script>
-      <!-- START OF RELEASE ENTRY BLOCK -->
-    <div style="background: #1a1d2e; border: 1px solid #2e344d; padding: 25px; border-radius: 8px; margin-bottom: 25px; border-left: 5px solid #b15eff; font-family: 'Segoe UI', sans-serif;">
-        <div style="color: #ffffff; font-size: 22px; font-weight: 700; margin-bottom: 12px; letter-spacing: 0.5px;">GT DIGITAL - Famo Nation Distro (Official 64-Album High-Res Discography)</div>
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px;">
-            <a href="https://www.qobuz.com/us-en/label/gt-digital-famo-nation-distro/download-streaming-albums/7433986" target="_blank" style="text-align: center; padding: 12px; border-radius: 6px; font-weight: bold; text-decoration: none; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; background-color: #4b597b; color: #fff;">Stream on Qobuz</a>
-            <a href="mailto:writerslegacyteammagazine@gmail.com" target="_blank" style="text-align: center; padding: 12px; border-radius: 6px; font-weight: bold; text-decoration: none; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; background-color: #ff542b; color: #fff;">Substack Hub</a>
-            <a href="https://archive.org" target="_blank" style="text-align: center; padding: 12px; border-radius: 6px; font-weight: bold; text-decoration: none; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; background-color: #2b3a4a; color: #fff;">Internet Archive</a>
-        </div>
-    </div>
-
-   <!-- SYSTEM MANUAL MANEUVER: MOVE 38 — BASE44 GLOBAL APP ANCHOR -->
-<div class="wltp-app-link-container" style="background: #1a1a1a; padding: 20px; border-radius: 12px; border: 1px solid #333; text-align: center; margin-top: 20px; font-family: sans-serif;">
-  <h4 style="color: #fff; margin: 0 0 10px 0; text-transform: uppercase; font-size: 14px; letter-spacing: 1px;">Base44 Live Gateway Active</h4>
-  <a href="https://writerslegacyteampublishingapp.base44.app/" target="_blank" style="display: inline-block; background: #6f42c1; color: #fff; text-decoration: none; font-family: monospace; font-size: 13px; font-weight: bold; padding: 10px 20px; border-radius: 6px; box-shadow: 0 4px 15px rgba(111, 66, 193, 0.4); text-transform: uppercase;">
-    🚀 Launch Base44 Distribution App
-  </a>
-</div>
-
-    <!-- END OF RELEASE ENTRY BLOCK --> 
 </body>
 </html>
-
-<!-- SYSTEM MANUAL MANEUVER: MOVE 39 — SPOTIFY INTEGRATION SUITE -->
-<div class="famo-media-player-container" style="background: #0e1a24; padding: 20px; border-radius: 12px; border: 2px solid #244a73; text-align: center; margin-top: 20px; font-family: sans-serif;">
-  
-  <div class="metadata-log-header" style="margin-bottom: 15px; border-bottom: 1px solid #102a43; padding-bottom: 10px;">
-    <h4 style="color: #4da6ff; margin: 0; text-transform: uppercase; font-size: 13px; letter-spacing: 1px; font-family: monospace;">🛰️ Upstream Logistics Media Terminal</h4>
-    <p style="color: #00ff66; font-family: monospace; font-size: 11px; margin: 5px 0 0 0; font-weight: bold;">[✓ SOURCE MATRIX STATUS: ACTIVE // SYNC VELOCITY 10⁺⁹⁹]</p>
-  </div>
-
-  <div class="spotify-embed-wrapper" style="position: relative; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
-    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1LGYFYd78zySv8O7qh5Kow?utm_source=generator&si=a8e374df8e65495c" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-  </div>
-
-  <div class="player-footer-data" style="margin-top: 15px; font-size: 11px; color: #cccccc; line-height: 1.4; text-align: left;">
-    <p style="margin: 3px 0; font-family: monospace;">• <strong>Playlist Title:</strong> TRAP BACK JURKKING #2</p>
-    <p style="margin: 3px 0; font-family: monospace;">• <strong>Master System DNA Hash:</strong> 5728a38b556f8f2603dd09d4350aeec6ba4cb73dfda08fceb6da605e26c61f2</p>
-    <p style="margin: 3px 0; font-family: monospace;">• <strong>Recon Validation Hash:</strong> 7679777DD0BF15B19608184FEC953359F20ADDB63708D437D36BBDF42B0C6C4A</p>
-  </div>
-</div>
-
