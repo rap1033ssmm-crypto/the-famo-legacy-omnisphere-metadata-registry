@@ -197,6 +197,26 @@
             </div>
         </section>
 
+        <section class="section" aria-labelledby="embed-heading">
+            <p class="section-kicker">Embeddable / Widget</p>
+            <h2 class="section-heading" id="embed-heading">Add the Registry to Your Site</h2>
+            <p class="section-intro">Embed this compact publication widget on The Pulse News Desk or another site that supports HTML iframes. It includes the publication's main identifiers and direct links; it does not collect visitor data.</p>
+            <pre class="hash-output" id="embed-code"><code>&lt;iframe
+  src="https://rap1033ssmm-crypto.github.io/the-famo-legacy-omnisphere-metadata-registry/widget.html"
+  title="Writer's Legacy Team Magazine publication registry"
+  width="100%"
+  height="380"
+  loading="lazy"
+  style="border: 0; max-width: 100%;"
+  referrerpolicy="strict-origin-when-cross-origin"&gt;
+&lt;/iframe&gt;</code></pre>
+            <div class="button-row" style="margin-top: 1rem;">
+                <button class="button" type="button" id="copy-embed">Copy embed code</button>
+                <a class="button secondary" href="./widget.html" target="_blank" rel="noopener noreferrer">Preview widget</a>
+                <span id="embed-copy-status" role="status" aria-live="polite"></span>
+            </div>
+        </section>
+
         <section class="section" aria-labelledby="provenance-heading">
             <p class="section-kicker">Section 5 / Provenance &amp; Legal</p>
             <h2 class="section-heading" id="provenance-heading">Section 4 Provenance, NAICS 516210 Classification &amp; Legal Footer</h2>
@@ -311,6 +331,17 @@
                 hashOutput.textContent = `${hashOutput.textContent}\nCopied to clipboard`;
             } catch {
                 hashOutput.textContent = `${hashOutput.textContent}\nClipboard access unavailable`;
+            }
+        });
+
+        document.getElementById("copy-embed").addEventListener("click", async () => {
+            const embedCode = document.getElementById("embed-code").textContent.trim();
+            const copyStatus = document.getElementById("embed-copy-status");
+            try {
+                await navigator.clipboard.writeText(embedCode);
+                copyStatus.textContent = "Embed code copied.";
+            } catch {
+                copyStatus.textContent = "Clipboard unavailable. Select the code above and copy it.";
             }
         });
     </script>

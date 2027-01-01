@@ -292,6 +292,11 @@ h1 {
     overflow-wrap: anywhere;
 }
 
+.hash-output code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
 .button-row {
     display: flex;
     flex-wrap: wrap;
@@ -312,6 +317,7 @@ h1 {
 .button.secondary {
     background: transparent;
     color: var(--hazard);
+    text-decoration: none;
 }
 
 .button:hover,
